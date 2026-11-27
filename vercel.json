@@ -1,5 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
   "outputDirectory": "public",
   "functions": {
     "api/index.py": {
@@ -10,6 +11,10 @@
     {
       "source": "/api/:path*",
       "destination": "/api/index.py?__path=:path*"
+    },
+    {
+      "source": "/",
+      "destination": "/index.html"
     }
   ],
   "headers": [

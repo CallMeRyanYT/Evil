@@ -17,4 +17,7 @@ native/java/*.class
 __pycache__/
 *.pyc
 .evil_cache/
+.vercel/
 node_modules/
+
+.vercel
