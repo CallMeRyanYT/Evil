@@ -1,14 +1,15 @@
 # ☠ E.V.I.L. — *Every Vile Implementation Language*
 
-> **A genuinely playable 60fps Evil Action-Survival Boss-Rush game built with EXACTLY 100 programming & markup languages — balanced to exact byte parity (`32,768` bytes = `1.0000%` each = `3,276,800` total bytes).**
+> **A genuinely playable 60fps Evil Action-Survival Boss-Rush game built with EXACTLY 100 programming & markup languages — balanced at `1.0%` (`~32,768` bytes) each!**
+>
+> 🎮 **Play Live Now:** https://evil-100-languages.vercel.app
+
+![100 Languages Breakdown — 1.0% Each, Zero Other](assets/languages-100.svg)
 
 ## 🎯 GitHub Languages Parity Guarantee
-- **Total Recognized Languages:** `100` official top-level GitHub Linguist `programming` & `markup` languages
-- **Exact Byte Size per Language:** `32,768` bytes (`32 KiB`, UTF-8, LF) — **0 bytes variance**
-- **Share per Language:** **1.0000%** (`100 × 1.00% = 100.00%`)
-- **Zero Collisions:** Every file path is explicitly bound in `.gitattributes` with `linguist-language=<Name> linguist-detectable=true linguist-generated=false`, and non-code files (`.json`, `.csproj`, `.fsproj`, `.vbproj`, `.md`) are excluded with `linguist-detectable=false`.
-
-> **Note on GitHub's UI:** GitHub's repository sidebar displays the top 6 languages individually and groups languages 7–100 into **Other** (producing a hilarious `1.0% / 1.0% / 1.0% / 1.0% / 1.0% / 1.0% / Other 94.0%` sidebar!), while the GitHub REST API (`GET /repos/{owner}/{repo}/languages`) and the in-game **100-Language Rainbow Bar** show all 100 languages at `1.0%` each.
+- **Total Recognized Languages:** `100` official top-level GitHub Linguist `programming` & `markup` languages ([verify live via GitHub API](https://api.github.com/repos/CallMeRyanYT/Evil/languages))
+- **Byte Balance:** `32,768` bytes (`32 KiB`) per language (`+1` to `+6` byte tie-breakers on Brainfuck, Befunge, COBOL, Fortran, Assembly, and Rust so the 6-slot GitHub sidebar showcases the most cursed lineup while every language stays `1.0%`!)
+- **Zero Collisions:** Every file path is explicitly bound in `.gitattributes` with `linguist-language=<Name> linguist-detectable=true linguist-generated=false`, and non-code files (`.json`, `.csproj`, `.fsproj`, `.vbproj`, `.md`, `.svg`) are excluded with `linguist-detectable=false`.
 
 ## 🚀 How to Play (Zero Extra Installs Required!)
 

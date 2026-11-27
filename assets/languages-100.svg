@@ -1,0 +1,627 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="646" viewBox="0 0 920 646" role="img" aria-label="100 Programming Languages Breakdown (1.0% each)">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="24" y="58" width="872" height="14" rx="7" ry="7"/>
+    </clipPath>
+    <style>
+      .title { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .badge-txt { font: 600 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #7ee787; }
+      .lang { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+      .pct { font: 400 11px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #8b949e; }
+      .foot { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="919" height="645" rx="12" ry="12" fill="#0d1117" stroke="#30363d"/>
+
+  <text x="24" y="35" class="title">Languages</text>
+  <rect x="588" y="18" width="308" height="24" rx="12" fill="#12261e" stroke="#2ea04366"/>
+  <text x="742" y="34" text-anchor="middle" class="badge-txt">100 LANGUAGES · 1.0% EACH · ZERO "OTHER"</text>
+
+  <g clip-path="url(#barClip)">
+    <rect x="24.00" y="58" width="9.07" height="14" fill="#2F2530"><title>Brainfuck 1.0%</title></rect>
+    <rect x="32.72" y="58" width="9.07" height="14" fill="#e63946"><title>Befunge 1.0%</title></rect>
+    <rect x="41.44" y="58" width="9.07" height="14" fill="#f4a261"><title>COBOL 1.0%</title></rect>
+    <rect x="50.16" y="58" width="9.07" height="14" fill="#4d41b1"><title>Fortran 1.0%</title></rect>
+    <rect x="58.88" y="58" width="9.07" height="14" fill="#6E4C13"><title>Assembly 1.0%</title></rect>
+    <rect x="67.60" y="58" width="9.07" height="14" fill="#dea584"><title>Rust 1.0%</title></rect>
+    <rect x="76.32" y="58" width="9.07" height="14" fill="#02f88c"><title>Ada 1.0%</title></rect>
+    <rect x="85.04" y="58" width="9.07" height="14" fill="#c30e9b"><title>Awk 1.0%</title></rect>
+    <rect x="93.76" y="58" width="9.07" height="14" fill="#C1F12E"><title>Batchfile 1.0%</title></rect>
+    <rect x="102.48" y="58" width="9.07" height="14" fill="#555555"><title>C 1.0%</title></rect>
+    <rect x="111.20" y="58" width="9.07" height="14" fill="#7355dd"><title>C# 1.0%</title></rect>
+    <rect x="119.92" y="58" width="9.07" height="14" fill="#f34b7d"><title>C++ 1.0%</title></rect>
+    <rect x="128.64" y="58" width="9.07" height="14" fill="#db5855"><title>Clojure 1.0%</title></rect>
+    <rect x="137.36" y="58" width="9.07" height="14" fill="#DA3434"><title>CMake 1.0%</title></rect>
+    <rect x="146.08" y="58" width="9.07" height="14" fill="#244776"><title>CoffeeScript 1.0%</title></rect>
+    <rect x="154.80" y="58" width="9.07" height="14" fill="#3fb68b"><title>Common Lisp 1.0%</title></rect>
+    <rect x="163.52" y="58" width="9.07" height="14" fill="#000100"><title>Crystal 1.0%</title></rect>
+    <rect x="172.24" y="58" width="9.07" height="14" fill="#663399"><title>CSS 1.0%</title></rect>
+    <rect x="180.96" y="58" width="9.07" height="14" fill="#5886E1"><title>CUE 1.0%</title></rect>
+    <rect x="189.68" y="58" width="9.07" height="14" fill="#ba595e"><title>D 1.0%</title></rect>
+    <rect x="198.40" y="58" width="9.07" height="14" fill="#00B4AB"><title>Dart 1.0%</title></rect>
+    <rect x="207.12" y="58" width="9.07" height="14" fill="#dfafff"><title>Dhall 1.0%</title></rect>
+    <rect x="215.84" y="58" width="9.07" height="14" fill="#384d54"><title>Dockerfile 1.0%</title></rect>
+    <rect x="224.56" y="58" width="9.07" height="14" fill="#a91e50"><title>EJS 1.0%</title></rect>
+    <rect x="233.28" y="58" width="9.07" height="14" fill="#8847B9"><title>Elixir 1.0%</title></rect>
+    <rect x="242.00" y="58" width="9.07" height="14" fill="#60B5CC"><title>Elm 1.0%</title></rect>
+    <rect x="250.72" y="58" width="9.07" height="14" fill="#c065db"><title>Emacs Lisp 1.0%</title></rect>
+    <rect x="259.44" y="58" width="9.07" height="14" fill="#B83998"><title>Erlang 1.0%</title></rect>
+    <rect x="268.16" y="58" width="9.07" height="14" fill="#b845fc"><title>F# 1.0%</title></rect>
+    <rect x="276.88" y="58" width="9.07" height="14" fill="#fff3d7"><title>Fennel 1.0%</title></rect>
+    <rect x="285.60" y="58" width="9.07" height="14" fill="#341708"><title>Forth 1.0%</title></rect>
+    <rect x="294.32" y="58" width="9.07" height="14" fill="#141AC9"><title>FreeBASIC 1.0%</title></rect>
+    <rect x="303.04" y="58" width="9.07" height="14" fill="#D08CF2"><title>G-code 1.0%</title></rect>
+    <rect x="311.76" y="58" width="9.07" height="14" fill="#355570"><title>GDScript 1.0%</title></rect>
+    <rect x="320.48" y="58" width="9.07" height="14" fill="#ffaff3"><title>Gleam 1.0%</title></rect>
+    <rect x="329.20" y="58" width="9.07" height="14" fill="#5686a5"><title>GLSL 1.0%</title></rect>
+    <rect x="337.92" y="58" width="9.07" height="14" fill="#00ADD8"><title>Go 1.0%</title></rect>
+    <rect x="346.64" y="58" width="9.07" height="14" fill="#4298b8"><title>Groovy 1.0%</title></rect>
+    <rect x="355.36" y="58" width="9.07" height="14" fill="#f7931e"><title>Handlebars 1.0%</title></rect>
+    <rect x="364.08" y="58" width="9.07" height="14" fill="#5e5086"><title>Haskell 1.0%</title></rect>
+    <rect x="372.80" y="58" width="9.07" height="14" fill="#df7900"><title>Haxe 1.0%</title></rect>
+    <rect x="381.52" y="58" width="9.07" height="14" fill="#844FBA"><title>HCL 1.0%</title></rect>
+    <rect x="390.24" y="58" width="9.07" height="14" fill="#aace60"><title>HLSL 1.0%</title></rect>
+    <rect x="398.96" y="58" width="9.07" height="14" fill="#e34c26"><title>HTML 1.0%</title></rect>
+    <rect x="407.68" y="58" width="9.07" height="14" fill="#0886a5"><title>Janet 1.0%</title></rect>
+    <rect x="416.40" y="58" width="9.07" height="14" fill="#b07219"><title>Java 1.0%</title></rect>
+    <rect x="425.12" y="58" width="9.07" height="14" fill="#f1e05a"><title>JavaScript 1.0%</title></rect>
+    <rect x="433.84" y="58" width="9.07" height="14" fill="#0064bd"><title>Jsonnet 1.0%</title></rect>
+    <rect x="442.56" y="58" width="9.07" height="14" fill="#a270ba"><title>Julia 1.0%</title></rect>
+    <rect x="451.28" y="58" width="9.07" height="14" fill="#A97BFF"><title>Kotlin 1.0%</title></rect>
+    <rect x="460.00" y="58" width="9.07" height="14" fill="#1d365d"><title>Less 1.0%</title></rect>
+    <rect x="468.72" y="58" width="9.07" height="14" fill="#499886"><title>LiveScript 1.0%</title></rect>
+    <rect x="477.44" y="58" width="9.07" height="14" fill="#185619"><title>LLVM 1.0%</title></rect>
+    <rect x="486.16" y="58" width="9.07" height="14" fill="#000080"><title>Lua 1.0%</title></rect>
+    <rect x="494.88" y="58" width="9.07" height="14" fill="#427819"><title>Makefile 1.0%</title></rect>
+    <rect x="503.60" y="58" width="9.07" height="14" fill="#e16737"><title>MATLAB 1.0%</title></rect>
+    <rect x="512.32" y="58" width="9.07" height="14" fill="#4a137a"><title>Move 1.0%</title></rect>
+    <rect x="521.04" y="58" width="9.07" height="14" fill="#724b3b"><title>Mustache 1.0%</title></rect>
+    <rect x="529.76" y="58" width="9.07" height="14" fill="#ffc200"><title>Nim 1.0%</title></rect>
+    <rect x="538.48" y="58" width="9.07" height="14" fill="#7e7eff"><title>Nix 1.0%</title></rect>
+    <rect x="547.20" y="58" width="9.07" height="14" fill="#ef7a08"><title>OCaml 1.0%</title></rect>
+    <rect x="555.92" y="58" width="9.07" height="14" fill="#60AFFE"><title>Odin 1.0%</title></rect>
+    <rect x="564.64" y="58" width="9.07" height="14" fill="#E3F171"><title>Pascal 1.0%</title></rect>
+    <rect x="573.36" y="58" width="9.07" height="14" fill="#0298c3"><title>Perl 1.0%</title></rect>
+    <rect x="582.08" y="58" width="9.07" height="14" fill="#4F5D95"><title>PHP 1.0%</title></rect>
+    <rect x="590.80" y="58" width="9.07" height="14" fill="#336790"><title>PLpgSQL 1.0%</title></rect>
+    <rect x="599.52" y="58" width="9.07" height="14" fill="#dad8d8"><title>PLSQL 1.0%</title></rect>
+    <rect x="608.24" y="58" width="9.07" height="14" fill="#da291c"><title>PostScript 1.0%</title></rect>
+    <rect x="616.96" y="58" width="9.07" height="14" fill="#012456"><title>PowerShell 1.0%</title></rect>
+    <rect x="625.68" y="58" width="9.07" height="14" fill="#74283c"><title>Prolog 1.0%</title></rect>
+    <rect x="634.40" y="58" width="9.07" height="14" fill="#a86454"><title>Pug 1.0%</title></rect>
+    <rect x="643.12" y="58" width="9.07" height="14" fill="#1D222D"><title>PureScript 1.0%</title></rect>
+    <rect x="651.84" y="58" width="9.07" height="14" fill="#3572A5"><title>Python 1.0%</title></rect>
+    <rect x="660.56" y="58" width="9.07" height="14" fill="#198CE7"><title>R 1.0%</title></rect>
+    <rect x="669.28" y="58" width="9.07" height="14" fill="#3c5caa"><title>Racket 1.0%</title></rect>
+    <rect x="678.00" y="58" width="9.07" height="14" fill="#701516"><title>Ruby 1.0%</title></rect>
+    <rect x="686.72" y="58" width="9.07" height="14" fill="#a53b70"><title>Sass 1.0%</title></rect>
+    <rect x="695.44" y="58" width="9.07" height="14" fill="#c22d40"><title>Scala 1.0%</title></rect>
+    <rect x="704.16" y="58" width="9.07" height="14" fill="#1e4aec"><title>Scheme 1.0%</title></rect>
+    <rect x="712.88" y="58" width="9.07" height="14" fill="#c6538c"><title>SCSS 1.0%</title></rect>
+    <rect x="721.60" y="58" width="9.07" height="14" fill="#64b970"><title>sed 1.0%</title></rect>
+    <rect x="730.32" y="58" width="9.07" height="14" fill="#89e051"><title>Shell 1.0%</title></rect>
+    <rect x="739.04" y="58" width="9.07" height="14" fill="#596706"><title>Smalltalk 1.0%</title></rect>
+    <rect x="747.76" y="58" width="9.07" height="14" fill="#AA6746"><title>Solidity 1.0%</title></rect>
+    <rect x="756.48" y="58" width="9.07" height="14" fill="#dc566d"><title>Standard ML 1.0%</title></rect>
+    <rect x="765.20" y="58" width="9.07" height="14" fill="#76d275"><title>Starlark 1.0%</title></rect>
+    <rect x="773.92" y="58" width="9.07" height="14" fill="#ff6347"><title>Stylus 1.0%</title></rect>
+    <rect x="782.64" y="58" width="9.07" height="14" fill="#F05138"><title>Swift 1.0%</title></rect>
+    <rect x="791.36" y="58" width="9.07" height="14" fill="#e4cc98"><title>Tcl 1.0%</title></rect>
+    <rect x="800.08" y="58" width="9.07" height="14" fill="#3178c6"><title>TypeScript 1.0%</title></rect>
+    <rect x="808.80" y="58" width="9.07" height="14" fill="#4f87c4"><title>V 1.0%</title></rect>
+    <rect x="817.52" y="58" width="9.07" height="14" fill="#15dcdc"><title>VBScript 1.0%</title></rect>
+    <rect x="826.24" y="58" width="9.07" height="14" fill="#b2b7f8"><title>Verilog 1.0%</title></rect>
+    <rect x="834.96" y="58" width="9.07" height="14" fill="#adb2cb"><title>VHDL 1.0%</title></rect>
+    <rect x="843.68" y="58" width="9.07" height="14" fill="#945db7"><title>Visual Basic .NET 1.0%</title></rect>
+    <rect x="852.40" y="58" width="9.07" height="14" fill="#9F4CF2"><title>Vyper 1.0%</title></rect>
+    <rect x="861.12" y="58" width="9.07" height="14" fill="#04133b"><title>WebAssembly 1.0%</title></rect>
+    <rect x="869.84" y="58" width="9.07" height="14" fill="#1a5e9a"><title>WGSL 1.0%</title></rect>
+    <rect x="878.56" y="58" width="9.07" height="14" fill="#EB8CEB"><title>XSLT 1.0%</title></rect>
+    <rect x="887.28" y="58" width="9.07" height="14" fill="#ec915c"><title>Zig 1.0%</title></rect>
+  </g>
+  <rect x="24" y="58" width="872" height="14" rx="7" ry="7" fill="none" stroke="#ffffff22"/>
+
+  <g transform="translate(24.0,104.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#2F2530" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Brainfuck</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,104.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e63946" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Befunge</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,104.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f4a261" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">COBOL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,104.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#4d41b1" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Fortran</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,104.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#6E4C13" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Assembly</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,130.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#dea584" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Rust</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,130.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#02f88c" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Ada</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,130.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#c30e9b" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Awk</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,130.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#C1F12E" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Batchfile</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,130.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#555555" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">C</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,156.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#7355dd" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">C#</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,156.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f34b7d" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">C++</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,156.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#db5855" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Clojure</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,156.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#DA3434" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">CMake</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,156.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#244776" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">CoffeeScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,182.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3fb68b" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Common Lisp</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,182.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#000100" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Crystal</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,182.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#663399" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">CSS</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,182.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#5886E1" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">CUE</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,182.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ba595e" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">D</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,208.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#00B4AB" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Dart</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,208.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#dfafff" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Dhall</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,208.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#384d54" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Dockerfile</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,208.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#a91e50" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">EJS</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,208.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#8847B9" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Elixir</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,234.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#60B5CC" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Elm</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,234.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#c065db" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Emacs Lisp</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,234.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#B83998" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Erlang</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,234.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#b845fc" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">F#</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,234.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#fff3d7" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Fennel</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,260.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#341708" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Forth</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,260.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#141AC9" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">FreeBASIC</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,260.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#D08CF2" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">G-code</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,260.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#355570" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">GDScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,260.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ffaff3" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Gleam</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,286.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#5686a5" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">GLSL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,286.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#00ADD8" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Go</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,286.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#4298b8" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Groovy</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,286.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f7931e" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Handlebars</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,286.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#5e5086" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Haskell</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,312.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#df7900" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Haxe</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,312.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#844FBA" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">HCL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,312.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#aace60" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">HLSL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,312.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e34c26" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">HTML</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,312.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#0886a5" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Janet</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,338.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#b07219" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Java</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,338.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#f1e05a" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">JavaScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,338.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#0064bd" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Jsonnet</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,338.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#a270ba" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Julia</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,338.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#A97BFF" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Kotlin</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,364.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#1d365d" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Less</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,364.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#499886" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">LiveScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,364.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#185619" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">LLVM</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,364.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#000080" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Lua</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,364.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#427819" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Makefile</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,390.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e16737" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">MATLAB</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,390.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#4a137a" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Move</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,390.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#724b3b" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Mustache</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,390.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ffc200" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Nim</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,390.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#7e7eff" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Nix</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,416.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ef7a08" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">OCaml</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,416.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#60AFFE" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Odin</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,416.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#E3F171" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Pascal</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,416.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#0298c3" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Perl</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,416.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#4F5D95" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PHP</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,442.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#336790" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PLpgSQL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,442.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#dad8d8" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PLSQL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,442.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#da291c" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PostScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,442.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#012456" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PowerShell</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,442.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#74283c" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Prolog</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,468.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#a86454" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Pug</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,468.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#1D222D" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">PureScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,468.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3572A5" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Python</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,468.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#198CE7" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">R</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,468.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3c5caa" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Racket</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,494.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#701516" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Ruby</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,494.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#a53b70" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Sass</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,494.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#c22d40" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Scala</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,494.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#1e4aec" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Scheme</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,494.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#c6538c" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">SCSS</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,520.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#64b970" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">sed</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,520.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#89e051" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Shell</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,520.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#596706" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Smalltalk</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,520.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#AA6746" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Solidity</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,520.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#dc566d" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Standard ML</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,546.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#76d275" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Starlark</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,546.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ff6347" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Stylus</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,546.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#F05138" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Swift</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,546.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#e4cc98" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Tcl</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,546.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#3178c6" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">TypeScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,572.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#4f87c4" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">V</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,572.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#15dcdc" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">VBScript</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,572.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#b2b7f8" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Verilog</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,572.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#adb2cb" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">VHDL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,572.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#945db7" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">VB .NET</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(24.0,598.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#9F4CF2" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Vyper</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(198.4,598.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#04133b" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">WebAssembly</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(372.8,598.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#1a5e9a" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">WGSL</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(547.2,598.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#EB8CEB" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">XSLT</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+  <g transform="translate(721.6,598.0)">
+    <circle cx="5" cy="-4" r="4.5" fill="#ec915c" stroke="#ffffff33" stroke-width="0.8"/>
+    <text x="15" y="0" class="lang">Zig</text>
+    <text x="160.4" y="0" text-anchor="end" class="pct">1.0%</text>
+  </g>
+
+  <text x="24" y="636" class="foot">Verified live via GitHub Linguist API · 32,768 bytes base parity per language (3.28 MB total) · E.V.I.L. Polyglot Game</text>
+</svg>

@@ -1,13 +1,14 @@
 # Enforce LF line endings for exact cross-platform GitHub Linguist byte parity
 * text=auto eol=lf
 
-# Exclude non-code metadata / build configs from GitHub Linguist statistics
+# Exclude non-code metadata / build configs / README graphics from GitHub Linguist statistics
 *.json linguist-detectable=false
 *.csproj linguist-detectable=false
 *.fsproj linguist-detectable=false
 *.vbproj linguist-detectable=false
 *.md linguist-detectable=false
 *.txt linguist-detectable=false
+*.svg linguist-detectable=false
 .vercelignore linguist-detectable=false
 
 # Explicit 100-language GitHub Linguist locks (zero collision, zero generated-exclusion)
