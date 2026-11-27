@@ -1,0 +1,640 @@
+/* E.V.I.L. — Every Vile Implementation Language Stylesheet & 22 Live CSS Curse Effects */
+
+:root {
+  --bg: #07070c;
+  --panel: #10111a;
+  --panel-2: #161826;
+  --border: #26293d;
+  --text: #eef1ff;
+  --muted: #8b93b3;
+  --crimson: #ff2a5f;
+  --amber: #ffb703;
+  --cyan: #00f5d4;
+  --violet: #9b5de5;
+  --accent: #ff2a5f;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  background: radial-gradient(circle at 50% 0%, #190918 0%, var(--bg) 62%);
+  color: var(--text);
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.app-shell {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.top-chrome {
+  background: linear-gradient(180deg, rgba(22, 24, 38, 0.95), rgba(13, 14, 24, 0.95));
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.brand-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.brand-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.brand-skull { font-size: 22px; color: var(--crimson); filter: drop-shadow(0 0 8px var(--crimson)); }
+.brand-title h1 { font-size: 20px; letter-spacing: 3px; color: #fff; text-shadow: 0 0 12px rgba(255, 42, 95, 0.7); }
+.brand-sub { font-size: 11px; color: var(--muted); }
+
+.parity-pill {
+  font-size: 11px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(255, 42, 95, 0.14);
+  border: 1px solid rgba(255, 42, 95, 0.5);
+  color: #ff8aa8;
+}
+
+.top-controls { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.ctrl-btn {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: transform 0.12s, border-color 0.15s, background 0.15s;
+}
+.ctrl-btn:hover { border-color: var(--crimson); transform: translateY(-1px); }
+.ctrl-btn.active { border-color: var(--cyan); color: var(--cyan); background: rgba(0, 245, 212, 0.1); }
+
+/* GitHub-Style 100-Language Rainbow Bar */
+.gh-bar-wrap { margin-top: 9px; }
+.gh-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 5px;
+  gap: 8px;
+}
+.gh-bar-label strong { color: var(--cyan); }
+
+.gh-rainbow-bar {
+  display: flex;
+  height: 15px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #0a0b12;
+  border: 1px solid #2a2e45;
+  box-shadow: inset 0 1px 4px rgba(0, 0, 0, 0.8);
+}
+
+.gh-slice {
+  flex: 1 1 1%;
+  height: 100%;
+  cursor: pointer;
+  opacity: 0.52;
+  transition: opacity 0.15s, transform 0.15s, filter 0.15s;
+  border-right: 1px solid rgba(0, 0, 0, 0.28);
+}
+.gh-slice:hover { opacity: 1; filter: brightness(1.35); transform: scaleY(1.25); }
+.gh-slice.conquered { opacity: 1; box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.45); }
+.gh-slice.active-slice { opacity: 1; filter: brightness(1.5); box-shadow: 0 0 10px #fff; animation: slicePulse 0.6s infinite alternate; }
+
+@keyframes slicePulse { from { transform: scaleY(1); } to { transform: scaleY(1.35); } }
+
+/* HUD Strip */
+.hud-strip {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(95px, 1fr)) 1.8fr;
+  gap: 8px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 12px;
+  align-items: center;
+}
+
+.hud-stat { display: flex; flex-direction: column; gap: 3px; }
+.hud-k { font-size: 10px; color: var(--muted); letter-spacing: 0.7px; }
+.hud-stat strong { font-size: 15px; color: #fff; }
+
+.bar-track { height: 7px; border-radius: 999px; background: #1d2033; overflow: hidden; }
+.bar-track.mini { height: 8px; margin-top: 3px; }
+.bar-fill { height: 100%; transition: width 0.12s ease; }
+.hp-fill { background: linear-gradient(90deg, #ff2a5f, #ff6b6b); }
+.dash-fill { background: linear-gradient(90deg, #00bbf9, #00f5d4); }
+.purge-fill { background: linear-gradient(90deg, #9b5de5, #f15bb5); }
+
+.hud-active-lang {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+.active-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--crimson); box-shadow: 0 0 10px var(--crimson); flex-shrink: 0; }
+.active-lang-name { font-size: 13px; font-weight: 700; }
+.active-runtime { font-size: 10px; color: var(--muted); }
+
+/* Curse Banner */
+.curse-banner {
+  background: linear-gradient(90deg, rgba(255, 42, 95, 0.14), rgba(16, 17, 26, 0.96) 55%, rgba(155, 93, 229, 0.16));
+  border: 1px solid rgba(255, 42, 95, 0.42);
+  border-radius: 10px;
+  padding: 8px 14px;
+}
+.curse-headline { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.curse-tier-tag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background: var(--crimson);
+  color: #fff;
+}
+.curse-timer { margin-left: auto; font-size: 13px; color: var(--amber); font-weight: 700; }
+.curse-taunt { font-size: 11px; color: #cfd6ff; margin-top: 4px; opacity: 0.9; }
+
+.boss-bar-wrap { display: flex; align-items: center; gap: 10px; margin-top: 7px; }
+.boss-label { font-size: 11px; color: #ff8aa8; font-weight: 700; white-space: nowrap; }
+.boss-track { flex: 1; height: 10px; background: #1d1222; border-radius: 999px; border: 1px solid #ff2a5f55; overflow: hidden; }
+.boss-fill { height: 100%; background: linear-gradient(90deg, #ff004c, #ff8800); transition: width 0.08s linear; }
+
+/* Main Game Stage */
+.stage-container { display: flex; flex-direction: column; gap: 8px; align-items: center; }
+
+.arena-frame {
+  position: relative;
+  width: 960px;
+  max-width: 100%;
+  aspect-ratio: 960 / 580;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--border);
+  box-shadow: 0 0 42px rgba(255, 42, 95, 0.2), 0 18px 50px rgba(0, 0, 0, 0.7);
+  background: #06070d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease, border-color 0.35s ease;
+}
+
+#gameCanvas, #glslCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+#glslCanvas { pointer-events: none; mix-blend-mode: screen; }
+
+.popup-layer { position: absolute; inset: 0; pointer-events: none; z-index: 6; }
+
+.evil-popup {
+  position: absolute;
+  width: 245px;
+  background: #14172a;
+  border: 2px solid #ff2a5f;
+  border-radius: 8px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.78);
+  pointer-events: auto;
+  overflow: hidden;
+  animation: popIn 0.2s ease-out;
+}
+@keyframes popIn { from { transform: scale(0.75); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.evil-popup-head {
+  background: linear-gradient(90deg, #8b0030, #ff2a5f);
+  padding: 4px 8px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.evil-popup-head button {
+  background: #140812;
+  color: #fff;
+  border: 1px solid #fff5;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 10px;
+  cursor: pointer;
+}
+.evil-popup-body { padding: 8px; font-size: 11px; color: #f6e4ec; line-height: 1.35; }
+
+/* Stage Overlays */
+.stage-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  background: rgba(5, 6, 12, 0.86);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.overlay-card {
+  max-width: 680px;
+  width: 100%;
+  background: linear-gradient(160deg, #131524, #0c0d16);
+  border: 1px solid rgba(255, 42, 95, 0.55);
+  border-radius: 16px;
+  padding: 24px 26px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+.evil-emblem { font-size: 34px; font-weight: 900; letter-spacing: 6px; color: var(--crimson); text-shadow: 0 0 20px rgba(255, 42, 95, 0.8); }
+.overlay-card h2 { font-size: 19px; margin: 6px 0 10px; color: #fff; }
+.overlay-desc { font-size: 12px; color: #c7cde8; line-height: 1.55; margin-bottom: 12px; }
+.runtime-summary { font-size: 11px; color: var(--cyan); background: rgba(0, 245, 212, 0.08); border: 1px solid rgba(0, 245, 212, 0.3); padding: 6px 10px; border-radius: 8px; margin-bottom: 14px; }
+
+.mode-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.mode-btn {
+  display: flex; flex-direction: column; gap: 4px; align-items: center; justify-content: center;
+  padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: #171a2d;
+  color: #fff; font: inherit; cursor: pointer; transition: transform 0.14s, border-color 0.15s, box-shadow 0.15s;
+}
+.mode-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255, 42, 95, 0.25); }
+.mode-btn.primary { border-color: var(--crimson); background: linear-gradient(135deg, #3c0a1d, #1c1026); }
+.mode-btn.chaos { border-color: var(--amber); background: linear-gradient(135deg, #351f07, #1c1026); }
+.mode-btn.sandbox { border-color: var(--cyan); background: linear-gradient(135deg, #072d32, #12172a); }
+.mode-title { font-size: 13px; font-weight: 700; }
+.mode-sub { font-size: 10px; color: var(--muted); }
+
+.controls-hint { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; font-size: 11px; color: var(--muted); }
+.controls-hint kbd { background: #1e2238; border: 1px solid #394066; border-radius: 4px; padding: 1px 5px; color: #fff; }
+
+.death-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 14px 0; }
+.death-stats div { background: #151828; border: 1px solid var(--border); border-radius: 8px; padding: 8px; display: flex; flex-direction: column; gap: 4px; }
+.death-stats span { font-size: 10px; color: var(--muted); }
+.death-stats strong { font-size: 18px; color: var(--amber); }
+
+.telemetry-bar {
+  width: 960px; max-width: 100%;
+  display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  font-size: 11px; color: var(--muted);
+  background: var(--panel); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px;
+}
+
+/* Modal & XSLT Codex */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 50; background: rgba(3, 4, 9, 0.85);
+  backdrop-filter: blur(5px); display: flex; align-items: center; justify-content: center; padding: 16px;
+}
+.modal-window {
+  width: min(1100px, 96vw); height: min(84vh, 760px);
+  background: var(--panel); border: 1px solid rgba(255, 42, 95, 0.5); border-radius: 14px;
+  display: flex; flex-direction: column; overflow: hidden;
+}
+.modal-window.narrow { width: min(820px, 94vw); }
+.modal-header { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--border); background: #141625; flex-shrink: 0; }
+.modal-sub { font-size: 11px; color: var(--muted); }
+.close-btn { background: #261626; color: #fff; border: 1px solid #ff2a5f66; border-radius: 6px; padding: 5px 11px; cursor: pointer; font: inherit; flex-shrink: 0; position: relative; z-index: 3; }
+
+.modal-toolbar { display: flex; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--border); flex-wrap: wrap; flex-shrink: 0; }
+#codexSearch { flex: 1; min-width: 220px; background: #0a0c15; color: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; font: inherit; font-size: 12px; }
+.tier-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.filter-pill { background: #16192a; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 5px 10px; font: inherit; font-size: 11px; cursor: pointer; }
+.filter-pill.active { background: rgba(255, 42, 95, 0.2); border-color: var(--crimson); color: #fff; }
+
+.codex-split { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); overflow: hidden; }
+.codex-list-pane { min-width: 0; overflow-y: auto; padding: 12px; border-right: 1px solid var(--border); }
+.xslt-summary { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; font-size: 11px; color: var(--cyan); }
+.xslt-badge { background: rgba(235, 140, 235, 0.16); border: 1px solid #eb8ceb; color: #f6b9f6; padding: 2px 7px; border-radius: 5px; font-size: 10px; }
+.codex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(225px, 1fr)); gap: 8px; }
+
+.codex-card { background: #131625; border: 1px solid var(--border); border-radius: 9px; padding: 9px; display: flex; flex-direction: column; gap: 5px; }
+.codex-card:hover { border-color: var(--crimson); }
+.codex-card-top { display: flex; align-items: center; gap: 6px; }
+.lang-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+.codex-lang-name { font-size: 12px; }
+.codex-tier { margin-left: auto; font-size: 9px; text-transform: uppercase; padding: 1px 6px; border-radius: 4px; }
+.tier-native { background: #123c2a; color: #5ef2b3; }
+.tier-browser { background: #122d4a; color: #67c7ff; }
+.tier-vm { background: #3b1c47; color: #e29bff; }
+.tier-polyglot { background: #382a14; color: #ffd166; }
+.codex-curse-title { font-size: 11px; color: #ffb3c6; }
+.codex-meta { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); }
+.codex-path { font-size: 9px; color: #6b7496; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.codex-actions { display: flex; gap: 6px; margin-top: 3px; }
+.btn-mini { flex: 1; padding: 4px 6px; border-radius: 5px; border: 1px solid var(--border); font: inherit; font-size: 10px; cursor: pointer; background: #1d2138; color: #fff; }
+.btn-unleash { background: #4a0e24; border-color: var(--crimson); color: #ffd3df; }
+
+.source-pane { min-width: 0; min-height: 0; display: flex; flex-direction: column; overflow: hidden; background: #0a0b12; }
+.source-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--border); background: #111320; flex-shrink: 0; }
+.source-head > div { min-width: 0; overflow: hidden; }
+.source-path { font-size: 10px; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.btn-unleash-big { background: var(--crimson); color: #fff; border: none; border-radius: 7px; padding: 7px 11px; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; flex-shrink: 0; }
+.source-code { flex: 1; min-width: 0; overflow: auto; padding: 12px; font-size: 11px; line-height: 1.45; color: #d8e1ff; white-space: pre; }
+
+.bench-body { flex: 1; min-height: 0; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 7px; }
+.bench-row { display: grid; grid-template-columns: 165px 1.2fr 70px 1.6fr; gap: 8px; font-size: 11px; background: #141728; border: 1px solid var(--border); border-radius: 7px; padding: 7px 10px; align-items: center; }
+.bench-lang { display: flex; align-items: center; gap: 7px; color: #f4f7ff; font-weight: 700; }
+
+@media (max-width: 920px) {
+  .hud-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .codex-split { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+}
+
+.hidden { display: none !important; }
+
+/* === 22 LIVE CSS CURSE MUTATIONS APPLIED DIRECTLY TO #arenaFrame === */
+.curse-flip { transform: rotate(180deg); border-color: #663399 !important; }
+.curse-tilt { transform: rotate(4.2deg) scale(0.97); }
+.curse-mirror { transform: scaleX(-1); }
+.curse-skew { transform: skewX(-4deg) scale(0.98); }
+.curse-invert { filter: invert(0.92) hue-rotate(180deg); }
+.curse-hue { filter: hue-rotate(135deg) saturate(1.55); }
+.curse-chroma { filter: saturate(1.8) contrast(1.16); }
+.curse-gray { filter: grayscale(0.92) contrast(1.25); }
+.curse-zoom { transform: scale(1.035); }
+.curse-crt { filter: contrast(1.18) brightness(0.96); border-color: #c1f12e !important; }
+.curse-matrix { filter: hue-rotate(75deg) contrast(1.15); border-color: #89e051 !important; }
+.curse-crimson { border-color: #ff2a5f !important; box-shadow: 0 0 48px rgba(255, 42, 95, 0.55) !important; }
+.curse-rust { border-color: #dea584 !important; box-shadow: 0 0 42px rgba(222, 165, 132, 0.45) !important; }
+.curse-violet { border-color: #9b5de5 !important; box-shadow: 0 0 42px rgba(155, 93, 229, 0.45) !important; }
+.curse-amber { border-color: #ffb703 !important; box-shadow: 0 0 42px rgba(255, 183, 3, 0.45) !important; }
+.curse-tint-blue { border-color: #3178c6 !important; box-shadow: 0 0 42px rgba(49, 120, 198, 0.45) !important; }
+.curse-scan { filter: contrast(1.12); }
+.curse-tunnel { box-shadow: inset 0 0 110px #000, 0 0 36px rgba(155, 93, 229, 0.45) !important; }
+.curse-pulse { animation: pulseCurse 1.1s ease-in-out infinite alternate; }
+.curse-drunk { animation: drunkCurse 2.6s ease-in-out infinite alternate; }
+.curse-tremor { animation: tremorCurse 0.16s linear infinite; }
+.curse-glitch { animation: glitchCurse 0.35s steps(2) infinite; }
+
+@keyframes pulseCurse { from { transform: scale(0.99); } to { transform: scale(1.02); } }
+@keyframes drunkCurse { from { transform: rotate(-3.2deg) skewY(-1deg); } to { transform: rotate(3.2deg) skewY(1deg); } }
+@keyframes tremorCurse { 0% { transform: translate(0, 0); } 25% { transform: translate(-2px, 1px); } 50% { transform: translate(2px, -1px); } 75% { transform: translate(-1px, -2px); } 100% { transform: translate(1px, 2px); } }
+@keyframes glitchCurse { 0% { filter: hue-rotate(0deg); } 50% { filter: hue-rotate(32deg) contrast(1.22); } 100% { filter: hue-rotate(-18deg); } }
+/* EVIL_PARITY_GRIMOIRE_BEGIN lang=css target=32768 */
+/* MODULE 002/100 | LANGUAGE CSS | TIER BROWSER */
+/* CURSE !important Gravity Flip | MECHANIC screen_flip | SEVERITY 4/5 */
+/* GITHUB_COLOR #663399 | SHADER_MODE 2 | PATTERN wave_fan */
+/* PARITY_GUARANTEE 32768 BYTES LF UTF8 | EXACT SHARE 1.00 PERCENT */
+/* WAVE_001 BOSS_HP_0508 SPD_133 ANG_063 CURSE_CSS_ACTIVE */
+/* WAVE_002 BOSS_HP_0536 SPD_138 ANG_100 CURSE_CSS_ACTIVE */
+/* WAVE_003 BOSS_HP_0564 SPD_143 ANG_137 CURSE_CSS_ACTIVE */
+/* WAVE_004 BOSS_HP_0592 SPD_148 ANG_174 CURSE_CSS_ACTIVE */
+/* WAVE_005 BOSS_HP_0620 SPD_153 ANG_211 CURSE_CSS_ACTIVE */
+/* WAVE_006 BOSS_HP_0648 SPD_158 ANG_248 CURSE_CSS_ACTIVE */
+/* WAVE_007 BOSS_HP_0676 SPD_163 ANG_285 CURSE_CSS_ACTIVE */
+/* WAVE_008 BOSS_HP_0704 SPD_168 ANG_322 CURSE_CSS_ACTIVE */
+/* WAVE_009 BOSS_HP_0732 SPD_173 ANG_359 CURSE_CSS_ACTIVE */
+/* WAVE_010 BOSS_HP_0760 SPD_178 ANG_036 CURSE_CSS_ACTIVE */
+/* WAVE_011 BOSS_HP_0788 SPD_183 ANG_073 CURSE_CSS_ACTIVE */
+/* WAVE_012 BOSS_HP_0816 SPD_128 ANG_110 CURSE_CSS_ACTIVE */
+/* WAVE_013 BOSS_HP_0844 SPD_133 ANG_147 CURSE_CSS_ACTIVE */
+/* WAVE_014 BOSS_HP_0872 SPD_138 ANG_184 CURSE_CSS_ACTIVE */
+/* WAVE_015 BOSS_HP_0900 SPD_143 ANG_221 CURSE_CSS_ACTIVE */
+/* WAVE_016 BOSS_HP_0928 SPD_148 ANG_258 CURSE_CSS_ACTIVE */
+/* WAVE_017 BOSS_HP_0956 SPD_153 ANG_295 CURSE_CSS_ACTIVE */
+/* WAVE_018 BOSS_HP_0984 SPD_158 ANG_332 CURSE_CSS_ACTIVE */
+/* WAVE_019 BOSS_HP_1012 SPD_163 ANG_009 CURSE_CSS_ACTIVE */
+/* WAVE_020 BOSS_HP_1040 SPD_168 ANG_046 CURSE_CSS_ACTIVE */
+/* WAVE_021 BOSS_HP_1068 SPD_173 ANG_083 CURSE_CSS_ACTIVE */
+/* WAVE_022 BOSS_HP_1096 SPD_178 ANG_120 CURSE_CSS_ACTIVE */
+/* WAVE_023 BOSS_HP_1124 SPD_183 ANG_157 CURSE_CSS_ACTIVE */
+/* WAVE_024 BOSS_HP_1152 SPD_128 ANG_194 CURSE_CSS_ACTIVE */
+/* WAVE_025 BOSS_HP_1180 SPD_133 ANG_231 CURSE_CSS_ACTIVE */
+/* WAVE_026 BOSS_HP_1208 SPD_138 ANG_268 CURSE_CSS_ACTIVE */
+/* WAVE_027 BOSS_HP_1236 SPD_143 ANG_305 CURSE_CSS_ACTIVE */
+/* WAVE_028 BOSS_HP_1264 SPD_148 ANG_342 CURSE_CSS_ACTIVE */
+/* WAVE_029 BOSS_HP_1292 SPD_153 ANG_019 CURSE_CSS_ACTIVE */
+/* WAVE_030 BOSS_HP_1320 SPD_158 ANG_056 CURSE_CSS_ACTIVE */
+/* WAVE_031 BOSS_HP_1348 SPD_163 ANG_093 CURSE_CSS_ACTIVE */
+/* WAVE_032 BOSS_HP_1376 SPD_168 ANG_130 CURSE_CSS_ACTIVE */
+/* WAVE_033 BOSS_HP_1404 SPD_173 ANG_167 CURSE_CSS_ACTIVE */
+/* WAVE_034 BOSS_HP_1432 SPD_178 ANG_204 CURSE_CSS_ACTIVE */
+/* WAVE_035 BOSS_HP_1460 SPD_183 ANG_241 CURSE_CSS_ACTIVE */
+/* WAVE_036 BOSS_HP_1488 SPD_128 ANG_278 CURSE_CSS_ACTIVE */
+/* WAVE_037 BOSS_HP_1516 SPD_133 ANG_315 CURSE_CSS_ACTIVE */
+/* WAVE_038 BOSS_HP_1544 SPD_138 ANG_352 CURSE_CSS_ACTIVE */
+/* WAVE_039 BOSS_HP_1572 SPD_143 ANG_029 CURSE_CSS_ACTIVE */
+/* WAVE_040 BOSS_HP_1600 SPD_148 ANG_066 CURSE_CSS_ACTIVE */
+/* WAVE_041 BOSS_HP_1628 SPD_153 ANG_103 CURSE_CSS_ACTIVE */
+/* WAVE_042 BOSS_HP_1656 SPD_158 ANG_140 CURSE_CSS_ACTIVE */
+/* WAVE_043 BOSS_HP_1684 SPD_163 ANG_177 CURSE_CSS_ACTIVE */
+/* WAVE_044 BOSS_HP_1712 SPD_168 ANG_214 CURSE_CSS_ACTIVE */
+/* WAVE_045 BOSS_HP_1740 SPD_173 ANG_251 CURSE_CSS_ACTIVE */
+/* WAVE_046 BOSS_HP_1768 SPD_178 ANG_288 CURSE_CSS_ACTIVE */
+/* WAVE_047 BOSS_HP_1796 SPD_183 ANG_325 CURSE_CSS_ACTIVE */
+/* WAVE_048 BOSS_HP_1824 SPD_128 ANG_002 CURSE_CSS_ACTIVE */
+/* WAVE_049 BOSS_HP_1852 SPD_133 ANG_039 CURSE_CSS_ACTIVE */
+/* WAVE_050 BOSS_HP_1880 SPD_138 ANG_076 CURSE_CSS_ACTIVE */
+/* WAVE_051 BOSS_HP_1908 SPD_143 ANG_113 CURSE_CSS_ACTIVE */
+/* WAVE_052 BOSS_HP_1936 SPD_148 ANG_150 CURSE_CSS_ACTIVE */
+/* WAVE_053 BOSS_HP_1964 SPD_153 ANG_187 CURSE_CSS_ACTIVE */
+/* WAVE_054 BOSS_HP_1992 SPD_158 ANG_224 CURSE_CSS_ACTIVE */
+/* WAVE_055 BOSS_HP_2020 SPD_163 ANG_261 CURSE_CSS_ACTIVE */
+/* WAVE_056 BOSS_HP_2048 SPD_168 ANG_298 CURSE_CSS_ACTIVE */
+/* WAVE_057 BOSS_HP_2076 SPD_173 ANG_335 CURSE_CSS_ACTIVE */
+/* WAVE_058 BOSS_HP_2104 SPD_178 ANG_012 CURSE_CSS_ACTIVE */
+/* WAVE_059 BOSS_HP_2132 SPD_183 ANG_049 CURSE_CSS_ACTIVE */
+/* WAVE_060 BOSS_HP_2160 SPD_128 ANG_086 CURSE_CSS_ACTIVE */
+/* WAVE_061 BOSS_HP_2188 SPD_133 ANG_123 CURSE_CSS_ACTIVE */
+/* WAVE_062 BOSS_HP_2216 SPD_138 ANG_160 CURSE_CSS_ACTIVE */
+/* WAVE_063 BOSS_HP_2244 SPD_143 ANG_197 CURSE_CSS_ACTIVE */
+/* WAVE_064 BOSS_HP_2272 SPD_148 ANG_234 CURSE_CSS_ACTIVE */
+/* WAVE_065 BOSS_HP_2300 SPD_153 ANG_271 CURSE_CSS_ACTIVE */
+/* WAVE_066 BOSS_HP_2328 SPD_158 ANG_308 CURSE_CSS_ACTIVE */
+/* WAVE_067 BOSS_HP_2356 SPD_163 ANG_345 CURSE_CSS_ACTIVE */
+/* WAVE_068 BOSS_HP_2384 SPD_168 ANG_022 CURSE_CSS_ACTIVE */
+/* WAVE_069 BOSS_HP_2412 SPD_173 ANG_059 CURSE_CSS_ACTIVE */
+/* WAVE_070 BOSS_HP_2440 SPD_178 ANG_096 CURSE_CSS_ACTIVE */
+/* WAVE_071 BOSS_HP_2468 SPD_183 ANG_133 CURSE_CSS_ACTIVE */
+/* WAVE_072 BOSS_HP_2496 SPD_128 ANG_170 CURSE_CSS_ACTIVE */
+/* WAVE_073 BOSS_HP_2524 SPD_133 ANG_207 CURSE_CSS_ACTIVE */
+/* WAVE_074 BOSS_HP_2552 SPD_138 ANG_244 CURSE_CSS_ACTIVE */
+/* WAVE_075 BOSS_HP_2580 SPD_143 ANG_281 CURSE_CSS_ACTIVE */
+/* WAVE_076 BOSS_HP_2608 SPD_148 ANG_318 CURSE_CSS_ACTIVE */
+/* WAVE_077 BOSS_HP_2636 SPD_153 ANG_355 CURSE_CSS_ACTIVE */
+/* WAVE_078 BOSS_HP_2664 SPD_158 ANG_032 CURSE_CSS_ACTIVE */
+/* WAVE_079 BOSS_HP_2692 SPD_163 ANG_069 CURSE_CSS_ACTIVE */
+/* WAVE_080 BOSS_HP_2720 SPD_168 ANG_106 CURSE_CSS_ACTIVE */
+/* WAVE_081 BOSS_HP_2748 SPD_173 ANG_143 CURSE_CSS_ACTIVE */
+/* WAVE_082 BOSS_HP_2776 SPD_178 ANG_180 CURSE_CSS_ACTIVE */
+/* WAVE_083 BOSS_HP_2804 SPD_183 ANG_217 CURSE_CSS_ACTIVE */
+/* WAVE_084 BOSS_HP_2832 SPD_128 ANG_254 CURSE_CSS_ACTIVE */
+/* WAVE_085 BOSS_HP_2860 SPD_133 ANG_291 CURSE_CSS_ACTIVE */
+/* WAVE_086 BOSS_HP_2888 SPD_138 ANG_328 CURSE_CSS_ACTIVE */
+/* WAVE_087 BOSS_HP_2916 SPD_143 ANG_005 CURSE_CSS_ACTIVE */
+/* WAVE_088 BOSS_HP_2944 SPD_148 ANG_042 CURSE_CSS_ACTIVE */
+/* WAVE_089 BOSS_HP_2972 SPD_153 ANG_079 CURSE_CSS_ACTIVE */
+/* WAVE_090 BOSS_HP_3000 SPD_158 ANG_116 CURSE_CSS_ACTIVE */
+/* WAVE_091 BOSS_HP_3028 SPD_163 ANG_153 CURSE_CSS_ACTIVE */
+/* WAVE_092 BOSS_HP_3056 SPD_168 ANG_190 CURSE_CSS_ACTIVE */
+/* WAVE_093 BOSS_HP_3084 SPD_173 ANG_227 CURSE_CSS_ACTIVE */
+/* WAVE_094 BOSS_HP_3112 SPD_178 ANG_264 CURSE_CSS_ACTIVE */
+/* WAVE_095 BOSS_HP_3140 SPD_183 ANG_301 CURSE_CSS_ACTIVE */
+/* WAVE_096 BOSS_HP_3168 SPD_128 ANG_338 CURSE_CSS_ACTIVE */
+/* WAVE_097 BOSS_HP_3196 SPD_133 ANG_015 CURSE_CSS_ACTIVE */
+/* WAVE_098 BOSS_HP_3224 SPD_138 ANG_052 CURSE_CSS_ACTIVE */
+/* WAVE_099 BOSS_HP_3252 SPD_143 ANG_089 CURSE_CSS_ACTIVE */
+/* WAVE_100 BOSS_HP_3280 SPD_148 ANG_126 CURSE_CSS_ACTIVE */
+/* WAVE_101 BOSS_HP_3308 SPD_153 ANG_163 CURSE_CSS_ACTIVE */
+/* WAVE_102 BOSS_HP_3336 SPD_158 ANG_200 CURSE_CSS_ACTIVE */
+/* WAVE_103 BOSS_HP_3364 SPD_163 ANG_237 CURSE_CSS_ACTIVE */
+/* WAVE_104 BOSS_HP_3392 SPD_168 ANG_274 CURSE_CSS_ACTIVE */
+/* WAVE_105 BOSS_HP_3420 SPD_173 ANG_311 CURSE_CSS_ACTIVE */
+/* WAVE_106 BOSS_HP_3448 SPD_178 ANG_348 CURSE_CSS_ACTIVE */
+/* WAVE_107 BOSS_HP_3476 SPD_183 ANG_025 CURSE_CSS_ACTIVE */
+/* WAVE_108 BOSS_HP_3504 SPD_128 ANG_062 CURSE_CSS_ACTIVE */
+/* WAVE_109 BOSS_HP_3532 SPD_133 ANG_099 CURSE_CSS_ACTIVE */
+/* WAVE_110 BOSS_HP_3560 SPD_138 ANG_136 CURSE_CSS_ACTIVE */
+/* WAVE_111 BOSS_HP_3588 SPD_143 ANG_173 CURSE_CSS_ACTIVE */
+/* WAVE_112 BOSS_HP_3616 SPD_148 ANG_210 CURSE_CSS_ACTIVE */
+/* WAVE_113 BOSS_HP_3644 SPD_153 ANG_247 CURSE_CSS_ACTIVE */
+/* WAVE_114 BOSS_HP_3672 SPD_158 ANG_284 CURSE_CSS_ACTIVE */
+/* WAVE_115 BOSS_HP_3700 SPD_163 ANG_321 CURSE_CSS_ACTIVE */
+/* WAVE_116 BOSS_HP_3728 SPD_168 ANG_358 CURSE_CSS_ACTIVE */
+/* WAVE_117 BOSS_HP_3756 SPD_173 ANG_035 CURSE_CSS_ACTIVE */
+/* WAVE_118 BOSS_HP_3784 SPD_178 ANG_072 CURSE_CSS_ACTIVE */
+/* WAVE_119 BOSS_HP_3812 SPD_183 ANG_109 CURSE_CSS_ACTIVE */
+/* WAVE_120 BOSS_HP_3840 SPD_128 ANG_146 CURSE_CSS_ACTIVE */
+/* WAVE_121 BOSS_HP_3868 SPD_133 ANG_183 CURSE_CSS_ACTIVE */
+/* WAVE_122 BOSS_HP_3896 SPD_138 ANG_220 CURSE_CSS_ACTIVE */
+/* WAVE_123 BOSS_HP_3924 SPD_143 ANG_257 CURSE_CSS_ACTIVE */
+/* WAVE_124 BOSS_HP_3952 SPD_148 ANG_294 CURSE_CSS_ACTIVE */
+/* WAVE_125 BOSS_HP_3980 SPD_153 ANG_331 CURSE_CSS_ACTIVE */
+/* WAVE_126 BOSS_HP_4008 SPD_158 ANG_008 CURSE_CSS_ACTIVE */
+/* WAVE_127 BOSS_HP_4036 SPD_163 ANG_045 CURSE_CSS_ACTIVE */
+/* WAVE_128 BOSS_HP_4064 SPD_168 ANG_082 CURSE_CSS_ACTIVE */
+/* WAVE_129 BOSS_HP_4092 SPD_173 ANG_119 CURSE_CSS_ACTIVE */
+/* WAVE_130 BOSS_HP_4120 SPD_178 ANG_156 CURSE_CSS_ACTIVE */
+/* WAVE_131 BOSS_HP_4148 SPD_183 ANG_193 CURSE_CSS_ACTIVE */
+/* WAVE_132 BOSS_HP_4176 SPD_128 ANG_230 CURSE_CSS_ACTIVE */
+/* WAVE_133 BOSS_HP_4204 SPD_133 ANG_267 CURSE_CSS_ACTIVE */
+/* WAVE_134 BOSS_HP_4232 SPD_138 ANG_304 CURSE_CSS_ACTIVE */
+/* WAVE_135 BOSS_HP_4260 SPD_143 ANG_341 CURSE_CSS_ACTIVE */
+/* WAVE_136 BOSS_HP_4288 SPD_148 ANG_018 CURSE_CSS_ACTIVE */
+/* WAVE_137 BOSS_HP_4316 SPD_153 ANG_055 CURSE_CSS_ACTIVE */
+/* WAVE_138 BOSS_HP_4344 SPD_158 ANG_092 CURSE_CSS_ACTIVE */
+/* WAVE_139 BOSS_HP_4372 SPD_163 ANG_129 CURSE_CSS_ACTIVE */
+/* WAVE_140 BOSS_HP_4400 SPD_168 ANG_166 CURSE_CSS_ACTIVE */
+/* WAVE_141 BOSS_HP_4428 SPD_173 ANG_203 CURSE_CSS_ACTIVE */
+/* WAVE_142 BOSS_HP_4456 SPD_178 ANG_240 CURSE_CSS_ACTIVE */
+/* WAVE_143 BOSS_HP_4484 SPD_183 ANG_277 CURSE_CSS_ACTIVE */
+/* WAVE_144 BOSS_HP_4512 SPD_128 ANG_314 CURSE_CSS_ACTIVE */
+/* WAVE_145 BOSS_HP_4540 SPD_133 ANG_351 CURSE_CSS_ACTIVE */
+/* WAVE_146 BOSS_HP_4568 SPD_138 ANG_028 CURSE_CSS_ACTIVE */
+/* WAVE_147 BOSS_HP_4596 SPD_143 ANG_065 CURSE_CSS_ACTIVE */
+/* WAVE_148 BOSS_HP_4624 SPD_148 ANG_102 CURSE_CSS_ACTIVE */
+/* WAVE_149 BOSS_HP_4652 SPD_153 ANG_139 CURSE_CSS_ACTIVE */
+/* WAVE_150 BOSS_HP_4680 SPD_158 ANG_176 CURSE_CSS_ACTIVE */
+/* WAVE_151 BOSS_HP_4708 SPD_163 ANG_213 CURSE_CSS_ACTIVE */
+/* WAVE_152 BOSS_HP_4736 SPD_168 ANG_250 CURSE_CSS_ACTIVE */
+/* WAVE_153 BOSS_HP_4764 SPD_173 ANG_287 CURSE_CSS_ACTIVE */
+/* WAVE_154 BOSS_HP_4792 SPD_178 ANG_324 CURSE_CSS_ACTIVE */
+/* WAVE_155 BOSS_HP_4820 SPD_183 ANG_001 CURSE_CSS_ACTIVE */
+/* WAVE_156 BOSS_HP_4848 SPD_128 ANG_038 CURSE_CSS_ACTIVE */
+/* WAVE_157 BOSS_HP_4876 SPD_133 ANG_075 CURSE_CSS_ACTIVE */
+/* WAVE_158 BOSS_HP_4904 SPD_138 ANG_112 CURSE_CSS_ACTIVE */
+/* WAVE_159 BOSS_HP_4932 SPD_143 ANG_149 CURSE_CSS_ACTIVE */
+/* WAVE_160 BOSS_HP_4960 SPD_148 ANG_186 CURSE_CSS_ACTIVE */
+/* WAVE_161 BOSS_HP_4988 SPD_153 ANG_223 CURSE_CSS_ACTIVE */
+/* WAVE_162 BOSS_HP_5016 SPD_158 ANG_260 CURSE_CSS_ACTIVE */
+/* WAVE_163 BOSS_HP_5044 SPD_163 ANG_297 CURSE_CSS_ACTIVE */
+/* WAVE_164 BOSS_HP_5072 SPD_168 ANG_334 CURSE_CSS_ACTIVE */
+/* WAVE_165 BOSS_HP_5100 SPD_173 ANG_011 CURSE_CSS_ACTIVE */
+/* WAVE_166 BOSS_HP_5128 SPD_178 ANG_048 CURSE_CSS_ACTIVE */
+/* WAVE_167 BOSS_HP_5156 SPD_183 ANG_085 CURSE_CSS_ACTIVE */
+/* WAVE_168 BOSS_HP_5184 SPD_128 ANG_122 CURSE_CSS_ACTIVE */
+/* WAVE_169 BOSS_HP_5212 SPD_133 ANG_159 CURSE_CSS_ACTIVE */
+/* WAVE_170 BOSS_HP_5240 SPD_138 ANG_196 CURSE_CSS_ACTIVE */
+/* WAVE_171 BOSS_HP_5268 SPD_143 ANG_233 CURSE_CSS_ACTIVE */
+/* WAVE_172 BOSS_HP_5296 SPD_148 ANG_270 CURSE_CSS_ACTIVE */
+/* WAVE_173 BOSS_HP_5324 SPD_153 ANG_307 CURSE_CSS_ACTIVE */
+/* WAVE_174 BOSS_HP_5352 SPD_158 ANG_344 CURSE_CSS_ACTIVE */
+/* WAVE_175 BOSS_HP_5380 SPD_163 ANG_021 CURSE_CSS_ACTIVE */
+/* WAVE_176 BOSS_HP_5408 SPD_168 ANG_058 CURSE_CSS_ACTIVE */
+/* WAVE_177 BOSS_HP_5436 SPD_173 ANG_095 CURSE_CSS_ACTIVE */
+/* WAVE_178 BOSS_HP_5464 SPD_178 ANG_132 CURSE_CSS_ACTIVE */
+/* WAVE_179 BOSS_HP_5492 SPD_183 ANG_169 CURSE_CSS_ACTIVE */
+/* WAVE_180 BOSS_HP_5520 SPD_128 ANG_206 CURSE_CSS_ACTIVE */
+/* WAVE_181 BOSS_HP_5548 SPD_133 ANG_243 CURSE_CSS_ACTIVE */
+/* WAVE_182 BOSS_HP_5576 SPD_138 ANG_280 CURSE_CSS_ACTIVE */
+/* WAVE_183 BOSS_HP_5604 SPD_143 ANG_317 CURSE_CSS_ACTIVE */
+/* WAVE_184 BOSS_HP_5632 SPD_148 ANG_354 CURSE_CSS_ACTIVE */
+/* WAVE_185 BOSS_HP_5660 SPD_153 ANG_031 CURSE_CSS_ACTIVE */
+/* WAVE_186 BOSS_HP_5688 SPD_158 ANG_068 CURSE_CSS_ACTIVE */
+/* WAVE_187 BOSS_HP_5716 SPD_163 ANG_105 CURSE_CSS_ACTIVE */
+/* WAVE_188 BOSS_HP_5744 SPD_168 ANG_142 CURSE_CSS_ACTIVE */
+/* WAVE_189 BOSS_HP_5772 SPD_173 ANG_179 CURSE_CSS_ACTIVE */
+/* WAVE_190 BOSS_HP_5800 SPD_178 ANG_216 CURSE_CSS_ACTIVE */
+/* WAVE_191 BOSS_HP_5828 SPD_183 ANG_253 CURSE_CSS_ACTIVE */
+/* WAVE_192 BOSS_HP_5856 SPD_128 ANG_290 CURSE_CSS_ACTIVE */
+/* WAVE_193 BOSS_HP_5884 SPD_133 ANG_327 CURSE_CSS_ACTIVE */
+/* WAVE_194 BOSS_HP_5912 SPD_138 ANG_004 CURSE_CSS_ACTIVE */
+/* WAVE_195 BOSS_HP_5940 SPD_143 ANG_041 CURSE_CSS_ACTIVE */
+/* WAVE_196 BOSS_HP_5968 SPD_148 ANG_078 CURSE_CSS_ACTIVE */
+/* WAVE_197 BOSS_HP_5996 SPD_153 ANG_115 CURSE_CSS_ACTIVE */
+/* WAVE_198 BOSS_HP_6024 SPD_158 ANG_152 CURSE_CSS_ACTIVE */
+/* WAVE_199 BOSS_HP_6052 SPD_163 ANG_189 CURSE_CSS_ACTIVE */
+/* WAVE_200 BOSS_HP_6080 SPD_168 ANG_226 CURSE_CSS_ACTIVE */
+/* WAVE_201 BOSS_HP_6108 SPD_173 ANG_263 CURSE_CSS_ACTIVE */
+/* WAVE_202 BOSS_HP_6136 SPD_178 ANG_300 CURSE_CSS_ACTIVE */
+/* WAVE_203 BOSS_HP_6164 SPD_183 ANG_337 CURSE_CSS_ACTIVE */
+/* WAVE_204 BOSS_HP_6192 SPD_128 ANG_014 CURSE_CSS_ACTIVE */
+/* WAVE_205 BOSS_HP_6220 SPD_133 ANG_051 CURSE_CSS_ACTIVE */
+/* WAVE_206 BOSS_HP_6248 SPD_138 ANG_088 CURSE_CSS_ACTIVE */
+/* WAVE_207 BOSS_HP_6276 SPD_143 ANG_125 CURSE_CSS_ACTIVE */
+/* WAVE_208 BOSS_HP_6304 SPD_148 ANG_162 CURSE_CSS_ACTIVE */
+/* WAVE_209 BOSS_HP_6332 SPD_153 ANG_199 CURSE_CSS_ACTIVE */
+/* WAVE_210 BOSS_HP_6360 SPD_158 ANG_236 CURSE_CSS_ACTIVE */
+/* WAVE_211 BOSS_HP_6388 SPD_163 ANG_273 CURSE_CSS_ACTIVE */
+/* WAVE_212 BOSS_HP_6416 SPD_168 ANG_310 CURSE_CSS_ACTIVE */
+/* WAVE_213 BOSS_HP_6444 SPD_173 ANG_347 CURSE_CSS_ACTIVE */
+/* WAVE_214 BOSS_HP_6472 SPD_178 ANG_024 CURSE_CSS_ACTIVE */
+/* WAVE_215 BOSS_HP_6500 SPD_183 ANG_061 CURSE_CSS_ACTIVE */
+/* WAVE_216 BOSS_HP_6528 SPD_128 ANG_098 CURSE_CSS_ACTIVE */
+/* WAVE_217 BOSS_HP_6556 SPD_133 ANG_135 CURSE_CSS_ACTIVE */
+/* WAVE_218 BOSS_HP_6584 SPD_138 ANG_172 CURSE_CSS_ACTIVE */
+/* WAVE_219 BOSS_HP_6612 SPD_143 ANG_209 CURSE_CSS_ACTIVE */
+/* WAVE_220 BOSS_HP_6640 SPD_148 ANG_246 CURSE_CSS_ACTIVE */
+/* WAVE_221 BOSS_HP_6668 SPD_153 ANG_283 CURSE_CSS_ACTIVE */
+/* WAVE_222 BOSS_HP_6696 SPD_158 ANG_320 CURSE_CSS_ACTIVE */
+/* WAVE_223 BOSS_HP_6724 SPD_163 ANG_357 CURSE_CSS_ACTIVE */
+/* WAVE_224 BOSS_HP_6752 SPD_168 ANG_034 CURSE_CSS_ACTIVE */
+/* WAVE_225 BOSS_HP_6780 SPD_173 ANG_071 CURSE_CSS_ACTIVE */
+/* WAVE_226 BOSS_HP_6808 SPD_178 ANG_108 CURSE_CSS_ACTIVE */
+/* WAVE_227 BOSS_HP_6836 SPD_183 ANG_145 CURSE_CSS_ACTIVE */
+/* WAVE_228 BOSS_HP_6864 SPD_128 ANG_182 CURSE_CSS_ACTIVE */
+/* WAVE_229 BOSS_HP_6892 SPD_133 ANG_219 CURSE_CSS_ACTIVE */
+/* WAVE_230 BOSS_HP_6920 SPD_138 ANG_256 CURSE_CSS_ACTIVE */
+/* WAVE_231 BOSS_HP_6948 SPD_143 ANG_293 CURSE_CSS_ACTIVE */
+/* WAVE_232 BOSS_HP_6976 SPD_148 ANG_330 CURSE_CSS_ACTIVE */
+/* WAVE_233 BOSS_HP_7004 SPD_153 ANG_007 CURSE_CSS_ACTIVE */
+/* WAVE_234 BOSS_HP_7032 SPD_158 ANG_044 CURSE_CSS_ACTIVE */
+/* WAVE_235 BOSS_HP_7060 SPD_163 ANG_081 CURSE_CSS_ACTIVE */
+/* WAVE_236 BOSS_HP_7088 SPD_168 ANG_118 CURSE_CSS_ACTIVE */
+/* WAVE_237 BOSS_HP_7116 SPD_173 ANG_155 CURSE_CSS_ACTIVE */
+/* WAVE_238 BOSS_HP_7144 SPD_178 ANG_192 CURSE_CSS_ACTIVE */
+/* WAVE_239 BOSS_HP_7172 SPD_183 ANG_229 CURSE_CSS_ACTIVE */
+/* WAVE_240 BOSS_HP_7200 SPD_128 ANG_266 CURSE_CSS_ACTIVE */
+/* WAVE_241 BOSS_HP_7228 SPD_133 ANG_303 CURSE_CSS_ACTIVE */
+/* WAVE_242 BOSS_HP_7256 SPD_138 ANG_340 CURSE_CSS_ACTIVE */
+/* WAVE_243 BOSS_HP_7284 SPD_143 ANG_017 CURSE_CSS_ACTIVE */
+/* WAVE_244 BOSS_HP_7312 SPD_148 ANG_054 CURSE_CSS_ACTIVE */
+/* WAVE_245 BOSS_HP_7340 SPD_153 ANG_091 CURSE_CSS_ACTIVE */
+/* PARITY_SPEC_XXXXXXXXXXXXXXXXXXXXXXXXXXXX */
+/* EVIL_PARITY_GRIMOIRE_END seal=0000000000 */

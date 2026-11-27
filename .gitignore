@@ -1,0 +1,20 @@
+# Compiled native binaries and build caches
+native/build/
+native/csharp/bin/
+native/csharp/obj/
+native/fsharp/bin/
+native/fsharp/obj/
+native/vbnet/bin/
+native/vbnet/obj/
+native/java/*.class
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.dll
+*.class
+*.wasm
+__pycache__/
+*.pyc
+.evil_cache/
+node_modules/
